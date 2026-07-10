@@ -9,7 +9,7 @@ Add this package through the configured Unity scoped registry.
 ```json
 {
   "dependencies": {
-    "jp.covagame.atomic-designed-ui": "0.1.0"
+    "jp.covagame.atomic-designed-ui": "0.1.1"
   }
 }
 ```
