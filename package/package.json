@@ -1,7 +1,7 @@
 {
   "name": "jp.covagame.atomic-designed-ui",
   "displayName": "CovaGame Atomic Designed UI",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "unity": "6000.0",
   "description": "Atomic Design UI package for Unity.",
   "author": {

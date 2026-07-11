@@ -101,14 +101,14 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 100000, guid: d4cb918494ec4062bfea5f1c9c44eb5a, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 7379023167080694327}
+      addedObject: {fileID: 7817702493506403208}
   m_SourcePrefab: {fileID: 100100000, guid: d4cb918494ec4062bfea5f1c9c44eb5a, type: 3}
 --- !u!1 &1911407269445544144 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 100000, guid: d4cb918494ec4062bfea5f1c9c44eb5a, type: 3}
   m_PrefabInstance: {fileID: 1911407269445578352}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &7379023167080694327
+--- !u!114 &7817702493506403208
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -117,11 +117,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 1911407269445544144}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 33852d96e93c468a859a12502697f364, type: 3}
+  m_Script: {fileID: 11500000, guid: c94de1ecdb1c4384a3695eaaea6e6b5e, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Covagame.AtomicDesignedUI::Covagame.AtomicDesignedUI.IconButtonView
+  m_EditorClassIdentifier: Covagame.AtomicDesign.UI2d::Covagame.AtomicDesign.UI2d.LabelButtonView
   _buttonView: {fileID: 1911407269445544149}
-  _iconView: {fileID: 0}
+  _labelView: {fileID: 2626013661383262557}
 --- !u!224 &1911407269445544145 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 100001, guid: d4cb918494ec4062bfea5f1c9c44eb5a, type: 3}
@@ -240,3 +240,14 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 200001, guid: 54c057297d4949e9ad58878c8ea59fa1, type: 3}
   m_PrefabInstance: {fileID: 2626013661383199769}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &2626013661383262557 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 200004, guid: 54c057297d4949e9ad58878c8ea59fa1, type: 3}
+  m_PrefabInstance: {fileID: 2626013661383199769}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e8b7499da1114381b18daf185ce2d42f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
