@@ -9,7 +9,7 @@ Add this package through the configured Unity scoped registry.
 ```json
 {
   "dependencies": {
-    "jp.covagame.atomic-designed-ui": "0.1.2"
+    "jp.covagame.atomic-designed-ui": "0.2.0"
   }
 }
 ```
@@ -17,11 +17,19 @@ Add this package through the configured Unity scoped registry.
 ## Components
 
 - `CommonButtonView`
-- `CommonLabelView`
+- `CommonLabelView` (`Text` / `TextMeshProUGUI`)
 - `CommonIconView`
-- `CommonToggleView`
+- `SimpleRadioButtonView`
+- `SimpleToggleButtonView`
 - `LabelButtonView`
 - `IconButtonView`
+- `LabeledValueView` (`Text` / `TextMeshProUGUI` prefabs)
+
+The TextMeshPro prefabs use the standard `LiberationSans SDF` asset from TextMesh Pro Essential Resources.
+Import the Essential Resources into projects that consume this package if they are not already present.
+
+Ready-to-use prefabs and sprites are provided as the optional `Starter Kit` sample. Import it from the
+Package Manager Samples section after installing the package.
 
 ## Package
 
@@ -30,12 +38,10 @@ package/
 +-- Editor
 +-- Editor/Covagame.AtomicDesignedUI.Editor.asmdef
 +-- Runtime
-+-- Runtime/Atoms
-+-- Runtime/Core
-+-- Runtime/Molecules
-+-- Runtime/Prefabs
-+-- Runtime/Covagame.AtomicDesignedUI.asmdef
-+-- Samples~
++-- Runtime/Scripts
++-- Samples~/StarterKit
++-- Samples~/StarterKit/Prefabs
++-- Samples~/StarterKit/Sprites
 +-- package.json
 +-- README.md
 +-- CHANGELOG.md

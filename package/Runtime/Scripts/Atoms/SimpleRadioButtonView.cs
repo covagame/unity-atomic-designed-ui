@@ -6,7 +6,7 @@ using UnityEngine.UI;
 
 namespace Covagame.AtomicDesign.UI2d
 {
-    public sealed class CommonToggleView : MonoBehaviour, IView<IToggleViewHubProperty>
+    public sealed class SimpleRadioButtonView : MonoBehaviour, IView<IToggleViewHubProperty>
     {
         [SerializeField] private Toggle _toggle;
         private CompositeDisposable _bindingDisposable = new();
@@ -30,7 +30,7 @@ namespace Covagame.AtomicDesign.UI2d
                 TryGetComponent(out _toggle);
             }
 
-            Assert.IsNotNull(_toggle, "[CommonToggleView] _toggle is null.");
+            Assert.IsNotNull(_toggle, $"[{nameof(SimpleRadioButtonView)}] {nameof(_toggle)} is null.");
         }
 
         private void OnDestroy()

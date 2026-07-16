@@ -12,16 +12,25 @@ The package source is placed in `package/`. The Unity project references it thro
 Dev-atomic-designed-ui/Assets/Atomic-Designed-UI/package -> ../../../package
 ```
 
-Samples are placed in `package/Samples~` so Unity Package Manager treats them as package samples. For development, `Dev-atomic-designed-ui/Assets/Atomic-Designed-UI/Samples` links to that folder.
+Prefab and sprite assets are placed in `package/Samples~/StarterKit` so users can import them as the optional
+`Starter Kit` sample from Unity Package Manager. For development,
+`Dev-atomic-designed-ui/Assets/Atomic-Designed-UI/Samples` links to `package/Samples~`.
 
 ## Components
 
 - `CommonButtonView`
-- `CommonLabelView`
+- `CommonLabelView` (`Text` / `TextMeshProUGUI`)
 - `CommonIconView`
-- `CommonToggleView`
+- `SimpleRadioButtonView`
+- `SimpleToggleButtonView`
 - `LabelButtonView`
 - `IconButtonView`
+- `LabeledValueView` (`Text` / `TextMeshProUGUI` prefabs)
+
+The development project includes Text Mesh Pro Essential Resources. Projects consuming the package must also
+import the Essential Resources before using the TextMeshPro prefabs.
+
+All future non-script runtime assets should be added under `package/Samples~/StarterKit`.
 
 ## Setup
 
@@ -52,12 +61,10 @@ package/
 +-- Editor
 +-- Editor/Covagame.AtomicDesignedUI.Editor.asmdef
 +-- Runtime
-+-- Runtime/Atoms
-+-- Runtime/Core
-+-- Runtime/Molecules
-+-- Runtime/Prefabs
-+-- Runtime/Covagame.AtomicDesignedUI.asmdef
-+-- Samples~
++-- Runtime/Scripts
++-- Samples~/StarterKit
++-- Samples~/StarterKit/Prefabs
++-- Samples~/StarterKit/Sprites
 +-- package.json
 +-- README.md
 +-- CHANGELOG.md

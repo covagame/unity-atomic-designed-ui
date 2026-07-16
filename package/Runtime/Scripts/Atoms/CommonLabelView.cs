@@ -1,5 +1,6 @@
 using Covagame.LVH.Common;
 using R3;
+using TMPro;
 using UnityEngine;
 using UnityEngine.Assertions;
 using UnityEngine.UI;
@@ -9,6 +10,7 @@ namespace Covagame.AtomicDesign.UI2d
     public sealed class CommonLabelView : MonoBehaviour, IView<ILabelViewHubProperty>
     {
         [SerializeField] private Text _label;
+        [SerializeField] private TMP_Text _textMeshProLabel;
         private CompositeDisposable _bindingDisposable = new();
 
         public void Dispose()
@@ -18,17 +20,22 @@ namespace Covagame.AtomicDesign.UI2d
 
         private void Reset()
         {
-            TryGetComponent(out _label);
+            ResolveLabel();
+            EnsureTextMeshProFont();
+        }
+
+        private void OnValidate()
+        {
+            ResolveLabel();
+            EnsureTextMeshProFont();
         }
 
         private void Awake()
         {
-            if (_label == null)
-            {
-                TryGetComponent(out _label);
-            }
-
-            Assert.IsNotNull(_label, "[CommonLabelView] _label is null.");
+            ResolveLabel();
+            EnsureTextMeshProFont();
+            Assert.IsTrue(_label != null || _textMeshProLabel != null,
+                $"[{nameof(CommonLabelView)}] Neither Text nor TMP_Text is assigned.");
         }
 
         private void OnDestroy()
@@ -42,8 +49,38 @@ namespace Covagame.AtomicDesign.UI2d
             _bindingDisposable = new CompositeDisposable();
 
             property.Text
-                .Subscribe(text => _label.text = text)
+                .Subscribe(SetText)
                 .AddTo(_bindingDisposable);
+        }
+
+        private void ResolveLabel()
+        {
+            if (_label == null && _textMeshProLabel == null)
+            {
+                TryGetComponent(out _label);
+                TryGetComponent(out _textMeshProLabel);
+            }
+        }
+
+        internal void SetText(string text)
+        {
+            if (_label != null)
+            {
+                _label.text = text;
+            }
+
+            if (_textMeshProLabel != null)
+            {
+                _textMeshProLabel.text = text;
+            }
+        }
+
+        private void EnsureTextMeshProFont()
+        {
+            if (_textMeshProLabel != null && _textMeshProLabel.font == null && TMP_Settings.defaultFontAsset != null)
+            {
+                _textMeshProLabel.font = TMP_Settings.defaultFontAsset;
+            }
         }
     }
 }

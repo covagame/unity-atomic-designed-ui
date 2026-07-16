@@ -1,7 +1,7 @@
 {
   "name": "jp.covagame.atomic-designed-ui",
   "displayName": "CovaGame Atomic Designed UI",
-  "version": "0.1.2",
+  "version": "0.2.0",
   "unity": "6000.0",
   "description": "Atomic Design UI package for Unity.",
   "author": {
@@ -16,9 +16,9 @@
   },
   "samples": [
     {
-      "displayName": "Samples",
-      "description": "Sample assets and scenes for CovaGame Atomic Designed UI.",
-      "path": "Samples~"
+      "displayName": "Starter Kit",
+      "description": "Ready-to-use UI prefabs and sprite assets for CovaGame Atomic Designed UI.",
+      "path": "Samples~/StarterKit"
     }
   ]
 }
